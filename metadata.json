@@ -1,0 +1,5 @@
+{
+  "name": "SuppleScience AI",
+  "description": "Una aplicación de referencia de suplementos basada en evidencia científica, impulsada por Gemini con búsqueda fundamentada (Grounding) para protocolos de salud y dosificación.",
+  "requestFramePermissions": []
+}
